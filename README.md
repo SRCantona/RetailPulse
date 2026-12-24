@@ -2,7 +2,8 @@
 
 > An end-to-end ETL, ERP automation, and Power BI analytics pipeline that imports a 40,000-order Saudi retail dataset into Odoo Online, solves SaaS timeouts and date-collapse bugs with batched background jobs, and turns it into interactive dashboards. Storytelling, repeatable, and portfolio-ready. ✨
 
-<img width="1555" height="1000" alt="Eastern Retail Odoo Sales Dashboard Overview" src="assets/Sales Dashboard.png" />
+<img width="1555" height="1000" alt="Eastern Retail Odoo Sales Dashboard Overview" src=<img width="678" height="929" alt="image" src="https://github.com/user-attachments/assets/eff8830f-6859-4447-b2bf-d9f64e010237" />
+ />
 
 ## 🚀 Quick Summary
 RetailPulse automatically:
