@@ -46,7 +46,7 @@ In Saudi Arabia's consumer tech and home-goods market, multi-category catalogs s
 
 🗂️ Office & Accessories (long-tail revenue)
 
-<img width="850" alt="Category Revenue Treemap" src="assets/category_treemap.png" />
+<img width="850" alt="Category Revenue Treemap" src="assets/Sales Dashboard.png" />
 
 ---
 
