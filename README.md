@@ -148,7 +148,8 @@ Key QA checks:
 ✅ Check `Monthly Sales` by toggling `Years` → `Months` / `Weeks`
 ✅ Replace unreadable 60-slice pies with ranked bars or treemaps
 
-<img width="100%" alt="Weekly Revenue Trend 2024 to 2025" src="assets/weekly_revenue.png" />
+<img width="1000" height="417" alt="chart s1" src="https://github.com/user-attachments/assets/249ce5d9-d955-4451-afa1-b850153de7cb" />
+
 
 ---
 
