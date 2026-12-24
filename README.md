@@ -61,7 +61,9 @@ Comparing **Units Sold** against **Revenue** exposed a classic data-analyst find
 
 | Units Sold (Nearly Flat Volume) | Revenue by Product (Price-Driven Skew) |
 | :---: | :---: |
-| <img width="100%" alt="Units Sold per Product" src="assets/units_sold.png" /> | <img width="100%" alt="Revenue by Product" src="assets/revenue_by_product.png" /> |
+| <img width="2328" height="997" alt="583cb988-1f75-48e6-9a85-5f45187a0fad" src="https://github.com/user-attachments/assets/26b2a47c-cce1-49cf-b5dc-7ed1f71d678a" />
+<img width="1000" height="433" alt="chart 2" src="https://github.com/user-attachments/assets/a7fb0052-7537-4e5a-aa24-a52806fe1330" />
+ |
 
 ---
 
