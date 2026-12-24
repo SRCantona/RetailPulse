@@ -1,9 +1,8 @@
-#  RetailPulse — Eastern Retail Odoo Pipeline & Power BI Dashboard (2024 → 2026)
+# RetailPulse — Eastern Retail Odoo Pipeline & Power BI Dashboard (2024 → 2026)
 
 > An end-to-end ETL, ERP automation, and Power BI analytics pipeline that imports a 40,000-order Saudi retail dataset into Odoo Online, solves SaaS timeouts and date-collapse bugs with batched background jobs, and turns it into interactive dashboards. Storytelling, repeatable, and portfolio-ready. ✨
 
-<!-- Replace with your GitHub-uploaded banner/dashboard image -->
-<img width="1555" height="870" alt="Eastern Retail Odoo & Power BI Overview" src="assets/odoo_dashboard.png" />
+<img width="1555" height="870" alt="Eastern Retail Odoo Sales Dashboard Overview" src="assets/odoo_dashboard.png" />
 
 ## 🚀 Quick Summary
 RetailPulse automatically:
@@ -47,6 +46,10 @@ In Saudi Arabia's consumer tech and home-goods market, multi-category catalogs s
 
 🗂️ Office & Accessories (long-tail revenue)
 
+<img width="850" alt="Category Revenue Treemap" src="assets/category_treemap.png" />
+
+---
+
 🧪 Price vs. Volume — What the charts actually revealed?
 
 Comparing **Units Sold** against **Revenue** exposed a classic data-analyst finding:
@@ -54,6 +57,10 @@ Comparing **Units Sold** against **Revenue** exposed a classic data-analyst find
 - Revenue swings sharply from ~2.2M SAR up to ~45.0M SAR (`Ceramic Steam Iron`, `Cordless Stick Vacuum`, `Countertop Dishwasher`)
 
 "Revenue here is price-driven rather than volume-driven — a key insight to call out when auditing synthetic or baseline retail datasets."
+
+| Units Sold (Nearly Flat Volume) | Revenue by Product (Price-Driven Skew) |
+| :---: | :---: |
+| <img width="100%" alt="Units Sold per Product" src="assets/units_sold.png" /> | <img width="100%" alt="Revenue by Product" src="assets/revenue_by_product.png" /> |
 
 ---
 
@@ -138,6 +145,8 @@ Key QA checks:
 ✅ Confirm outgoing deliveries drain to `0` open transfers
 ✅ Check `Monthly Sales` by toggling `Years` → `Months` / `Weeks`
 ✅ Replace unreadable 60-slice pies with ranked bars or treemaps
+
+<img width="100%" alt="Weekly Revenue Trend 2024 to 2025" src="assets/weekly_revenue.png" />
 
 ---
 
